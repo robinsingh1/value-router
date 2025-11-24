@@ -80,7 +80,7 @@ response = client.chat.send(
 
 For detailed documentation, visit:
 - [OpenRouter API Reference](https://openrouter.ai/docs/api-reference)
-- [Value Router GitHub](https://github.com/yourusername/value-router)
+- [Value Router GitHub](https://github.com/robinsingh1/value-router)
 
 ## License
 

@@ -10,7 +10,7 @@ dependencies = [
     "httpx >=0.28.1",
     "pydantic >=2.11.2",
 ]
-urls.repository = "https://github.com/yourusername/value-router.git"
+urls.repository = "https://github.com/robinsingh1/value-router.git"
 license = { text = "Apache-2.0" }
 
 [dependency-groups]
